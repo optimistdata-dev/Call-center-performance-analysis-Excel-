@@ -2,7 +2,7 @@
 
 **An interactive Excel dashboard that shows which reps, time periods and customer groups drive revenue and satisfaction at a call center, and where to improve.**
 
-![Dashboard overview](images/dashboard-all-reps.png)
+![Dashboard overview](images/Dashboard.png)
 
 ---
 
@@ -77,11 +77,11 @@ To answer it, I broke it into five questions:
 
 | R01 | R02 | R03 |
 |:---:|:---:|:---:|
-| ![R01](images/dashboard-R01.png) | ![R02](images/dashboard-R02.png) | ![R03](images/dashboard-R03.png) |
+| ![R01](images/R01.png) | ![R02](images/R02.png) | ![R03](images/R03.png) |
 
 | R04 | R05 |
 |:---:|:---:|
-| ![R04](images/dashboard-R04.png) | ![R05](images/dashboard-R05.png) |
+| ![R04](images/R04.png) | ![R05](images/R05.png) |
 
 ---
 
@@ -119,18 +119,18 @@ To answer it, I broke it into five questions:
 
 ---
 
-## 🙏 Credits
+## Credits
 
-The practice dataset comes from the free 4-hour Excel course by [**Chandoo.org**](https://chandoo.org/wp/wp-content/uploads/2024/12/4-hour-course-xl-files.zip). 
+The dataset comes from the 4-hour Excel course by [**Chandoo.org**](https://chandoo.org/wp/wp-content/uploads/2024/12/4-hour-course-xl-files.zip). 
 
 ---
 
 ## 👤 About Me
 
-**[I am Ismail Adelakun]**, building a career in data analysis, with a varsity degree backgrounds in biochemistry(BSc) and education(PGDE).
+**I am Ismail Adelakun**, building a career in data analysis, with varsity degrees backgrounds in biochemistry(BSc) and education(PGDE).
 
-- 💼 LinkedIn: [your-link]
-- 🐦 X: [your-handle]
-- 📧 Email: [ismailademolaadelakun@gmail.com]
+- LinkedIn: 
+- X: 
+- Email: ismailademolaadelakun@gmail.com
 
 *Open to data analysis roles and freelance projects. Let's connect!*
