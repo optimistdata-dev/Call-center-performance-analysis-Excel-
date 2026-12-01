@@ -2,8 +2,7 @@
 
 **An interactive Excel dashboard that shows which reps, time periods and customer groups drive revenue and satisfaction at a call center, and where to improve.**
 
-![Dashboard overview](images/Dashboard.png)
-
+<img src="Dashboard.png" width="800">
 ---
 
 ## Business Question
@@ -77,11 +76,11 @@ To answer it, I broke it into five questions:
 
 | R01 | R02 | R03 |
 |:---:|:---:|:---:|
-| ![R01](images/R01.png) | ![R02](images/R02.png) | ![R03](images/R03.png) |
+| <img src="R01.png" width="800"> | <img src="R02.png" width="800"> | <img src="R03.png" width="800"> |
 
 | R04 | R05 |
 |:---:|:---:|
-| ![R04](images/R04.png) | ![R05](images/R05.png) |
+| <img src="R04.png" width="800"> | <img src="R05.png" width="800"> |
 
 ---
 
@@ -104,10 +103,10 @@ To answer it, I broke it into five questions:
 
 ## About the Data
 
-- **1,000 calls** from **Jan 1 to Dec 31, 2023**, handled by **5 reps** (R01–R05)
+- **1,000 calls** from **Jan 1 to Dec 31, 2025**, handled by **5 reps** (R01–R05)
 - **15 customers** across **3 Ohio cities** (Cincinnati, Cleveland, Columbus), with gender and age
 - Each call has duration, purchase amount (USD) and a satisfaction rating (1–5)
-- The `FY` column uses a **July–June fiscal year**, so Jul–Dec 2023 is labeled FY2024
+- The `FY` column uses a **July–June fiscal year**, so Jul–Dec 2025 is labeled FY2026
 
 ---
 
