@@ -84,7 +84,7 @@ To answer it, I broke it into five questions:
 
 ---
 
-## 🛠️ Excel Skills Demonstrated
+## Excel Skills Demonstrated
 
 | Area | What I used |
 |---|---|
@@ -112,7 +112,7 @@ To answer it, I broke it into five questions:
 
 ## ▶️ How to Use
 
-1. Download `P3_MY_CHANDOO_DASHBOARD.xlsx` and open it in **Microsoft Excel** (desktop version recommended, since slicers and the Data Model may not work fully in Excel Online).
+1. Download `P3 MY Call Center Project.xlsx` and open it in **Microsoft Excel** (desktop version recommended, since slicers and the Data Model may not work fully in Excel Online).
 2. Go to the **Dashboard** sheet.
 3. Click a rep in the slicer to filter. Click again, or use the clear-filter icon, to see all reps.
 
