@@ -128,8 +128,8 @@ The dataset comes from the 4-hour Excel course by [**Chandoo.org**](https://chan
 
 **I am Ismail Adelakun**, building a career in data analysis, with varsity degrees backgrounds in biochemistry(BSc) and education(PGDE).
 
-- LinkedIn: 
-- X: 
+- LinkedIn: https://www.linkedin.com/in/ismail-ademola-adelakun
+- X: https://x.com/optimistdata
 - Email: ismailademolaadelakun@gmail.com
 
 *Open to data analysis roles and freelance projects. Let's connect!*
